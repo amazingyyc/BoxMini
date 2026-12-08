@@ -1,0 +1,1014 @@
+{
+  "cad_source": "boxmini_v2.FCStd",
+  "cad_layout": "v2",
+  "joint_range_note": "V2 uses legacy limits; collision sweep not validated",
+  "sim": {
+    "timestep": 0.002,
+    "integrator": "implicitfast",
+    "disable_eulerdamp": true,
+    "maxhullvert": 64
+  },
+  "servo": {
+    "mass_g": 21.0,
+    "vin_v": 7.4,
+    "kt_nm_a": 0.5644993,
+    "r_ohm": 2.9664762,
+    "stall_torque_nm": 1.4081673131239012,
+    "rated_torque_nm": 0.363,
+    "armature_kgm2": 0.001827386,
+    "friction_base_nm": 0.0119507,
+    "friction_viscous_nms_rad": 0.0047672,
+    "command_delay_s": 0.000978,
+    "max_duty": 0.97,
+    "duty_per_rad_per_p": 0.163,
+    "p_gain": 32,
+    "d_gain": 0,
+    "encoder_resolution": 4096,
+    "home_raw_ticks": 2048,
+    "horn_ccw_ticks_sign": -1
+  },
+  "contact": {
+    "sole_friction": [
+      0.8,
+      0.005,
+      0.0001
+    ],
+    "sole_solref": [
+      0.02,
+      1.0
+    ],
+    "sole_solimp": [
+      0.9,
+      0.95,
+      0.001
+    ],
+    "sole_condim": 3,
+    "sole_priority": 0,
+    "floor_priority": 1,
+    "sole_slice_mm": 7.5,
+    "body_condim": 3,
+    "body_friction": [
+      0.2,
+      0.005,
+      0.0001
+    ],
+    "body_priority": 2
+  },
+  "printed_eff_density_g_cm3": {
+    "Hip_Top_Plate": 0.991,
+    "Trunk_Base": 1.02,
+    "L_Hip_Yaw_Bracket": 1.2,
+    "Hip_Yaw_Bracket": 1.2,
+    "L_Hip_Roll_Plate": 1.178,
+    "R_Hip_Roll_Plate": 1.178,
+    "Left_Hip_Roll": 1.11,
+    "Right_Hip_Roll": 1.11,
+    "L_Thigh_Plate": 1.035,
+    "Thigh_Plate": 1.035,
+    "L_Shank_Plate": 0.99,
+    "Shank_Plate": 0.99,
+    "Left_Foot": 1.209,
+    "Right_Foot": 1.209,
+    "Left_Foot_Bottom": 1.209,
+    "Right_Foot_Bottom": 1.209
+  },
+  "fixed_mass_g": {
+    "Battery_NP_F550": 102.0,
+    "Battery_Holder_NP_F": 12.0,
+    "ZREO_3W": 12.0,
+    "PCB": 12.0,
+    "Adafruit_LSM6DSOX_v1": 2.0,
+    "_3221_Mini_Panel_Mount_Switch_v2": 5.0
+  },
+  "extra_point_masses": {
+    "base_link": [
+      {
+        "name": "UBEC_5V_3A",
+        "mass_g": 8.0,
+        "pos_cad_mm": [
+          -22.75,
+          -13.0,
+          49.4
+        ]
+      },
+      {
+        "name": "Capacitor_1000uF_1",
+        "mass_g": 2.0,
+        "pos_cad_mm": [
+          33.7,
+          27.5,
+          63.5
+        ]
+      },
+      {
+        "name": "Capacitor_1000uF_2",
+        "mass_g": 2.0,
+        "pos_cad_mm": [
+          33.7,
+          27.5,
+          75.8
+        ]
+      },
+      {
+        "name": "Trunk_Wiring_Harness",
+        "mass_g": 22.0,
+        "pos_cad_mm": [
+          0.0,
+          6.0,
+          50.0
+        ]
+      }
+    ],
+    "l_hip_yaw_link": [
+      {
+        "name": "L_Hip_Servo_Cable",
+        "mass_g": 2.5,
+        "pos_cad_mm": [
+          29.5,
+          5.0,
+          12.0
+        ]
+      }
+    ],
+    "r_hip_yaw_link": [
+      {
+        "name": "R_Hip_Servo_Cable",
+        "mass_g": 2.5,
+        "pos_cad_mm": [
+          -29.5,
+          5.0,
+          12.0
+        ]
+      }
+    ],
+    "l_thigh_link": [
+      {
+        "name": "L_Thigh_Servo_Cable",
+        "mass_g": 3.5,
+        "pos_cad_mm": [
+          62.0,
+          10.0,
+          -18.0
+        ]
+      }
+    ],
+    "r_thigh_link": [
+      {
+        "name": "R_Thigh_Servo_Cable",
+        "mass_g": 3.5,
+        "pos_cad_mm": [
+          -62.0,
+          10.0,
+          -18.0
+        ]
+      }
+    ],
+    "l_shank_link": [
+      {
+        "name": "L_Shank_Servo_Cable",
+        "mass_g": 2.5,
+        "pos_cad_mm": [
+          50.0,
+          16.0,
+          -65.0
+        ]
+      }
+    ],
+    "r_shank_link": [
+      {
+        "name": "R_Shank_Servo_Cable",
+        "mass_g": 2.5,
+        "pos_cad_mm": [
+          -50.0,
+          16.0,
+          -65.0
+        ]
+      }
+    ]
+  },
+  "bearing_mass_g": 3.0,
+  "screw_unit_g": {
+    "M2x5_cap": 0.26,
+    "M2x8_cap": 0.32,
+    "M2x5_csk": 0.14,
+    "M2x8_csk": 0.21,
+    "M2x5_tap": 0.2,
+    "M2.5x6_tap": 0.35,
+    "M2.5x6_csk": 0.28,
+    "M3x6_csk_nut": 0.8
+  },
+  "actuator": {
+    "kp": 7.345000705254269,
+    "force_limit": 1.365922293730184,
+    "back_emf_damping": 0.10742019764071933,
+    "joint_damping": 0.11218739764071933
+  },
+  "links": {
+    "base_link": {
+      "mass_g": 276.157,
+      "extra_point_mass_g": 34.0,
+      "com_cad_mm": [
+        -0.536,
+        -4.248,
+        55.736
+      ],
+      "origin_cad_mm": [
+        0.0,
+        -6.2838,
+        1.6064
+      ]
+    },
+    "l_hip_yaw_link": {
+      "mass_g": 36.243,
+      "extra_point_mass_g": 2.5,
+      "com_cad_mm": [
+        23.639,
+        -7.239,
+        3.763
+      ],
+      "origin_cad_mm": [
+        29.5,
+        -6.2838,
+        1.6064
+      ]
+    },
+    "l_hip_roll_link": {
+      "mass_g": 6.456,
+      "extra_point_mass_g": 0.0,
+      "com_cad_mm": [
+        41.033,
+        -17.65,
+        1.606
+      ],
+      "origin_cad_mm": [
+        29.5,
+        -6.2838,
+        1.6064
+      ]
+    },
+    "l_thigh_link": {
+      "mass_g": 58.742,
+      "extra_point_mass_g": 3.5,
+      "com_cad_mm": [
+        62.824,
+        12.263,
+        -22.345
+      ],
+      "origin_cad_mm": [
+        66.1019,
+        -6.9338,
+        1.6064
+      ]
+    },
+    "l_shank_link": {
+      "mass_g": 31.77,
+      "extra_point_mass_g": 2.5,
+      "com_cad_mm": [
+        56.66,
+        14.671,
+        -88.699
+      ],
+      "origin_cad_mm": [
+        66.1019,
+        31.7467,
+        -46.8479
+      ]
+    },
+    "l_foot_link": {
+      "mass_g": 16.957,
+      "extra_point_mass_g": 0.0,
+      "com_cad_mm": [
+        60.937,
+        2.53,
+        -121.072
+      ],
+      "origin_cad_mm": [
+        66.1019,
+        9.1244,
+        -104.5734
+      ]
+    },
+    "r_hip_yaw_link": {
+      "mass_g": 36.243,
+      "extra_point_mass_g": 2.5,
+      "com_cad_mm": [
+        -23.639,
+        -7.239,
+        3.763
+      ],
+      "origin_cad_mm": [
+        -29.5,
+        -6.2838,
+        1.6064
+      ]
+    },
+    "r_hip_roll_link": {
+      "mass_g": 6.456,
+      "extra_point_mass_g": 0.0,
+      "com_cad_mm": [
+        -41.033,
+        -17.65,
+        1.606
+      ],
+      "origin_cad_mm": [
+        -29.5,
+        -6.2838,
+        1.6064
+      ]
+    },
+    "r_thigh_link": {
+      "mass_g": 58.742,
+      "extra_point_mass_g": 3.5,
+      "com_cad_mm": [
+        -62.824,
+        12.263,
+        -22.345
+      ],
+      "origin_cad_mm": [
+        -66.1019,
+        -6.9338,
+        1.6064
+      ]
+    },
+    "r_shank_link": {
+      "mass_g": 31.771,
+      "extra_point_mass_g": 2.5,
+      "com_cad_mm": [
+        -56.66,
+        14.671,
+        -88.699
+      ],
+      "origin_cad_mm": [
+        -66.1019,
+        31.7467,
+        -46.8479
+      ]
+    },
+    "r_foot_link": {
+      "mass_g": 16.957,
+      "extra_point_mass_g": 0.0,
+      "com_cad_mm": [
+        -60.937,
+        2.53,
+        -121.072
+      ],
+      "origin_cad_mm": [
+        -66.1019,
+        9.1244,
+        -104.5734
+      ]
+    }
+  },
+  "parts": {
+    "Hip_Top_Plate": {
+      "label": "一体式髋部与躯干主支架 (珊蝴红)",
+      "cad_object": "Hip_Top_Plate",
+      "link": "base_link",
+      "mass_g": 33.688,
+      "note": "slicer eff_rho=0.991 g/cm3",
+      "screws_g": 6.96
+    },
+    "Trunk_Base": {
+      "label": "躯干下底座_双髋偏航轴承座 (琥珀金)",
+      "cad_object": "Trunk_Base",
+      "link": "base_link",
+      "mass_g": 4.195,
+      "note": "slicer eff_rho=1.020 g/cm3",
+      "screws_g": 1.88
+    },
+    "Standoff_M2_Front": {
+      "label": "前躯干对锁铜柱_M2x25 (黄铜)",
+      "cad_object": "Standoff_M2_Front",
+      "link": "base_link",
+      "mass_g": 1.217,
+      "note": "brass, solid"
+    },
+    "Standoff_M2_Rear": {
+      "label": "后躯干对锁铜柱_M2x25 (黄铜)",
+      "cad_object": "Standoff_M2_Rear",
+      "link": "base_link",
+      "mass_g": 1.217,
+      "note": "brass, solid"
+    },
+    "Servo_Hip_Top": {
+      "label": "03_右竖直旋转舵机 (玄铁黑)",
+      "cad_object": "Servo_Hip_Top",
+      "link": "base_link",
+      "mass_g": 21.0,
+      "note": "spec-sheet mass, uniform density"
+    },
+    "L_Servo_Hip_Top": {
+      "label": "03_左竖直旋转舵机 (玄铁黑)",
+      "cad_object": "L_Servo_Hip_Top",
+      "link": "base_link",
+      "mass_g": 21.0,
+      "note": "spec-sheet mass, uniform density"
+    },
+    "Bearing_L_Hip_Yaw": {
+      "label": "05_左髋偏航轴承_ET2216 (轴承钢)",
+      "cad_object": "Bearing_L_Hip_Yaw",
+      "link": "base_link",
+      "mass_g": 3.0,
+      "note": "assumed mass, uniform density"
+    },
+    "Bearing_R_Hip_Yaw": {
+      "label": "05_右髋偏航轴承_ET2216 (轴承钢)",
+      "cad_object": "Bearing_R_Hip_Yaw",
+      "link": "base_link",
+      "mass_g": 3.0,
+      "note": "assumed mass, uniform density"
+    },
+    "Adafruit_LSM6DSOX_v1": {
+      "label": "01_六轴IMU_LSM6DS3TR-C_模型",
+      "cad_object": "Adafruit_LSM6DSOX_v1",
+      "link": "base_link",
+      "mass_g": 2.0,
+      "note": "fixed mass, uniform box"
+    },
+    "Battery_NP_F550": {
+      "label": "02_锂电池_NP-F550_官方模型 (炭黑)",
+      "cad_object": "Battery_NP_F550",
+      "link": "base_link",
+      "mass_g": 102.0,
+      "note": "fixed mass, uniform box"
+    },
+    "Battery_Holder_NP_F": {
+      "label": "03_通用型NPF成品电池仓_正装 (暗灰)",
+      "cad_object": "Battery_Holder_NP_F",
+      "link": "base_link",
+      "mass_g": 12.0,
+      "note": "fixed mass, uniform box"
+    },
+    "ZREO_3W": {
+      "label": "06_主控主板_Radxa_ZERO_3W_官方模型",
+      "cad_object": "ZREO_3W",
+      "link": "base_link",
+      "mass_g": 12.0,
+      "note": "fixed mass, uniform box"
+    },
+    "PCB": {
+      "label": "07_舵机驱动板_Waveshare_官方模型",
+      "cad_object": "PCB",
+      "link": "base_link",
+      "mass_g": 12.0,
+      "note": "fixed mass, uniform box"
+    },
+    "_3221_Mini_Panel_Mount_Switch_v2": {
+      "label": "05_带线免焊摇头总开关_MTS_官方模型",
+      "cad_object": "_3221_Mini_Panel_Mount_Switch_v2",
+      "link": "base_link",
+      "mass_g": 5.0,
+      "note": "fixed mass, uniform box"
+    },
+    "L_Hip_Yaw_Bracket": {
+      "label": "04_左髋高架连接板 (明黄)",
+      "cad_object": "L_Hip_Yaw_Bracket",
+      "link": "l_hip_yaw_link",
+      "mass_g": 4.7,
+      "note": "slicer eff_rho=1.200 g/cm3",
+      "screws_g": 2.32
+    },
+    "L_Servo_Hip_Yaw": {
+      "label": "01_左髋yaw舵机 (玄铁黑)",
+      "cad_object": "L_Servo_Hip_Yaw",
+      "link": "l_hip_yaw_link",
+      "mass_g": 21.0,
+      "note": "spec-sheet mass, uniform density"
+    },
+    "L_Hip_Roll_Plate": {
+      "label": "06_左髋横滚轴承压板 (琥珀金)",
+      "cad_object": "L_Hip_Roll_Plate",
+      "link": "l_hip_yaw_link",
+      "mass_g": 1.922,
+      "note": "slicer eff_rho=1.178 g/cm3",
+      "screws_g": 0.8
+    },
+    "Bearing_L_Hip_Roll": {
+      "label": "07_左髋横滚轴承_ET2216 (轴承钢)",
+      "cad_object": "Bearing_L_Hip_Roll",
+      "link": "l_hip_yaw_link",
+      "mass_g": 3.0,
+      "note": "assumed mass, uniform density"
+    },
+    "Left_Hip_Roll": {
+      "label": "02_左髋roll (深空蓝)",
+      "cad_object": "Left_Hip_Roll",
+      "link": "l_hip_roll_link",
+      "mass_g": 3.896,
+      "note": "slicer eff_rho=1.110 g/cm3",
+      "screws_g": 2.56
+    },
+    "L_Servo_J3_Hip": {
+      "label": "01_左大腿舵机_HD1910 (玄铁黑)",
+      "cad_object": "L_Servo_J3_Hip",
+      "link": "l_thigh_link",
+      "mass_g": 21.0,
+      "note": "spec-sheet mass, uniform density"
+    },
+    "L_Servo_J4_Knee": {
+      "label": "02_左膝关节舵机_HD1910 (玄铁黑)",
+      "cad_object": "L_Servo_J4_Knee",
+      "link": "l_thigh_link",
+      "mass_g": 21.0,
+      "note": "spec-sheet mass, uniform density"
+    },
+    "L_Thigh_Plate": {
+      "label": "大腿连接板 · 参数化",
+      "cad_object": "L_Thigh_Plate_Parametric",
+      "link": "l_thigh_link",
+      "mass_g": 5.642,
+      "note": "slicer eff_rho=1.035 g/cm3",
+      "screws_g": 1.6
+    },
+    "Bearing_L_Hip_Pitch": {
+      "label": "07_左大腿髋俯仰轴承_ET2216 (轴承钢)",
+      "cad_object": "Bearing_L_Hip_Pitch",
+      "link": "l_thigh_link",
+      "mass_g": 3.0,
+      "note": "assumed mass, uniform density"
+    },
+    "Bearing_L_Knee_Pitch": {
+      "label": "08_左膝俯仰轴承_ET2216 (轴承钢)",
+      "cad_object": "Bearing_L_Knee_Pitch",
+      "link": "l_thigh_link",
+      "mass_g": 3.0,
+      "note": "assumed mass, uniform density"
+    },
+    "L_Shank_Plate": {
+      "label": "左小腿连接板 · 参数化",
+      "cad_object": "L_Shank_Plate_Parametric",
+      "link": "l_shank_link",
+      "mass_g": 5.95,
+      "note": "slicer eff_rho=0.990 g/cm3",
+      "screws_g": 2.32
+    },
+    "L_Servo_J5_Ankle": {
+      "label": "05_左脚踝舵机_HD1910 (玄铁黑)",
+      "cad_object": "L_Servo_J5_Ankle",
+      "link": "l_shank_link",
+      "mass_g": 21.0,
+      "note": "spec-sheet mass, uniform density"
+    },
+    "Left_Foot": {
+      "label": "左脚掌 · 一体式 U 型 3 mm",
+      "cad_object": "Left_Foot",
+      "link": "l_foot_link",
+      "mass_g": 15.357,
+      "note": "slicer eff_rho=1.209 g/cm3",
+      "screws_g": 1.6
+    },
+    "Hip_Yaw_Bracket": {
+      "label": "04_右髋高架连接板 (明黄)",
+      "cad_object": "Hip_Yaw_Bracket",
+      "link": "r_hip_yaw_link",
+      "mass_g": 4.7,
+      "note": "slicer eff_rho=1.200 g/cm3",
+      "screws_g": 2.32
+    },
+    "Servo_Hip_Yaw": {
+      "label": "01_右髋yaw舵机 (玄铁黑)",
+      "cad_object": "Servo_Hip_Yaw",
+      "link": "r_hip_yaw_link",
+      "mass_g": 21.0,
+      "note": "spec-sheet mass, uniform density"
+    },
+    "R_Hip_Roll_Plate": {
+      "label": "06_右髋横滚轴承压板 (琥珀金)",
+      "cad_object": "R_Hip_Roll_Plate",
+      "link": "r_hip_yaw_link",
+      "mass_g": 1.922,
+      "note": "slicer eff_rho=1.178 g/cm3",
+      "screws_g": 0.8
+    },
+    "Bearing_R_Hip_Roll": {
+      "label": "07_右髋横滚轴承_ET2216 (轴承钢)",
+      "cad_object": "Bearing_R_Hip_Roll",
+      "link": "r_hip_yaw_link",
+      "mass_g": 3.0,
+      "note": "assumed mass, uniform density"
+    },
+    "Right_Hip_Roll": {
+      "label": "02_右髋roll (深空蓝)",
+      "cad_object": "Right_Hip_Roll",
+      "link": "r_hip_roll_link",
+      "mass_g": 3.896,
+      "note": "slicer eff_rho=1.110 g/cm3",
+      "screws_g": 2.56
+    },
+    "Servo_J3_Hip": {
+      "label": "01_右大腿舵机_HD1910 (玄铁黑)",
+      "cad_object": "Servo_J3_Hip",
+      "link": "r_thigh_link",
+      "mass_g": 21.0,
+      "note": "spec-sheet mass, uniform density"
+    },
+    "Servo_J4_Knee": {
+      "label": "02_右膝关节舵机_HD1910 (玄铁黑)",
+      "cad_object": "Servo_J4_Knee",
+      "link": "r_thigh_link",
+      "mass_g": 21.0,
+      "note": "spec-sheet mass, uniform density"
+    },
+    "Thigh_Plate": {
+      "label": "大腿连接板 · 参数化001",
+      "cad_object": "Thigh_Plate_Parametric",
+      "link": "r_thigh_link",
+      "mass_g": 5.642,
+      "note": "slicer eff_rho=1.035 g/cm3",
+      "screws_g": 1.6
+    },
+    "Bearing_R_Hip_Pitch": {
+      "label": "07_右大腿髋俯仰轴承_ET2216 (轴承钢)",
+      "cad_object": "Bearing_R_Hip_Pitch",
+      "link": "r_thigh_link",
+      "mass_g": 3.0,
+      "note": "assumed mass, uniform density"
+    },
+    "Bearing_R_Knee_Pitch": {
+      "label": "08_右膝俯仰轴承_ET2216 (轴承钢)",
+      "cad_object": "Bearing_R_Knee_Pitch",
+      "link": "r_thigh_link",
+      "mass_g": 3.0,
+      "note": "assumed mass, uniform density"
+    },
+    "Shank_Plate": {
+      "label": "小腿连接板 · 参数化",
+      "cad_object": "Shank_Plate_Parametric",
+      "link": "r_shank_link",
+      "mass_g": 5.951,
+      "note": "slicer eff_rho=0.990 g/cm3",
+      "screws_g": 2.32
+    },
+    "Servo_J5_Ankle": {
+      "label": "05_右脚踝舵机_HD1910 (玄铁黑)",
+      "cad_object": "Servo_J5_Ankle",
+      "link": "r_shank_link",
+      "mass_g": 21.0,
+      "note": "spec-sheet mass, uniform density"
+    },
+    "Right_Foot": {
+      "label": "右脚掌 · 一体式 U 型 3 mm",
+      "cad_object": "Right_Foot",
+      "link": "r_foot_link",
+      "mass_g": 15.357,
+      "note": "slicer eff_rho=1.209 g/cm3",
+      "screws_g": 1.6
+    }
+  },
+  "total_mass_kg": 0.5764931659885035,
+  "base_height_m": 0.13123996598984347,
+  "com_world_m": [
+    -0.007208343083913583,
+    -0.0002567957051668846,
+    0.13538916249704583
+  ],
+  "joint_anchor_world_m": {
+    "l_hip_yaw": [
+      0.0,
+      0.0295,
+      0.13123996598984347
+    ],
+    "l_hip_roll": [
+      0.0,
+      0.0295,
+      0.13123996598984347
+    ],
+    "l_hip_pitch": [
+      0.0006499999999999844,
+      0.06610194534841661,
+      0.13123996598984344
+    ],
+    "l_knee": [
+      -0.03803053499598201,
+      0.06610194534841661,
+      0.08278569669987722
+    ],
+    "l_ankle": [
+      -0.015408174367049844,
+      0.06610194534841661,
+      0.025060236116399917
+    ],
+    "r_hip_yaw": [
+      0.0,
+      -0.0295,
+      0.13123996598984347
+    ],
+    "r_hip_roll": [
+      0.0,
+      -0.0295,
+      0.13123996598984347
+    ],
+    "r_hip_pitch": [
+      0.0006499999999999986,
+      -0.06610194534841661,
+      0.13123996598984347
+    ],
+    "r_knee": [
+      -0.03803053499598202,
+      -0.06610194534841661,
+      0.0827856966998772
+    ],
+    "r_ankle": [
+      -0.015408174367049809,
+      -0.06610194534841661,
+      0.025060236116399945
+    ]
+  },
+  "sole_box_world_m": {
+    "l_foot_link": {
+      "centre": [
+        -0.007517807261682183,
+        0.060700000000000004,
+        0.0030000001000000387
+      ],
+      "half": [
+        0.0230000001,
+        0.015,
+        0.003
+      ]
+    },
+    "r_foot_link": {
+      "centre": [
+        -0.007517807261682165,
+        -0.060700000000000004,
+        0.0030000001000000664
+      ],
+      "half": [
+        0.0230000001,
+        0.015,
+        0.003
+      ]
+    }
+  },
+  "servo_mapping": {
+    "l_hip_yaw": {
+      "servo_id": 1,
+      "cad_part": "L_Servo_Hip_Top",
+      "stator_link": "base_link",
+      "rotor_link": "child",
+      "horn_out_mj": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "mj_axis": [
+        0,
+        0,
+        1
+      ],
+      "ccw_to_mj_sign": -1,
+      "ticks_sign": 1,
+      "zero_offset_rad": 0.0,
+      "home_ticks": 2048,
+      "limit_ticks": [
+        1365,
+        2731
+      ],
+      "formula": "goal_ticks = 2048 + (+1) * round((q_mj_rad - 0.0) * 651.8986)"
+    },
+    "l_hip_roll": {
+      "servo_id": 3,
+      "cad_part": "L_Servo_Hip_Yaw",
+      "stator_link": "l_hip_yaw_link",
+      "rotor_link": "child",
+      "horn_out_mj": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "mj_axis": [
+        1,
+        0,
+        0
+      ],
+      "ccw_to_mj_sign": 1,
+      "ticks_sign": -1,
+      "zero_offset_rad": 0.0,
+      "home_ticks": 2048,
+      "limit_ticks": [
+        1764,
+        2492
+      ],
+      "formula": "goal_ticks = 2048 + (-1) * round((q_mj_rad - 0.0) * 651.8986)"
+    },
+    "l_hip_pitch": {
+      "servo_id": 5,
+      "cad_part": "L_Servo_J3_Hip",
+      "stator_link": "l_thigh_link",
+      "rotor_link": "parent",
+      "horn_out_mj": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "mj_axis": [
+        0,
+        1,
+        0
+      ],
+      "ccw_to_mj_sign": 1,
+      "ticks_sign": -1,
+      "zero_offset_rad": 0.0,
+      "home_ticks": 2048,
+      "limit_ticks": [
+        1024,
+        3072
+      ],
+      "formula": "goal_ticks = 2048 + (-1) * round((q_mj_rad - 0.0) * 651.8986)"
+    },
+    "l_knee": {
+      "servo_id": 7,
+      "cad_part": "L_Servo_J4_Knee",
+      "stator_link": "l_thigh_link",
+      "rotor_link": "child",
+      "horn_out_mj": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "mj_axis": [
+        0,
+        1,
+        0
+      ],
+      "ccw_to_mj_sign": -1,
+      "ticks_sign": 1,
+      "zero_offset_rad": 0.0,
+      "home_ticks": 2048,
+      "limit_ticks": [
+        1229,
+        3186
+      ],
+      "formula": "goal_ticks = 2048 + (+1) * round((q_mj_rad - 0.0) * 651.8986)"
+    },
+    "l_ankle": {
+      "servo_id": 9,
+      "cad_part": "L_Servo_J5_Ankle",
+      "stator_link": "l_shank_link",
+      "rotor_link": "child",
+      "horn_out_mj": [
+        -0.0,
+        1.0,
+        -0.0
+      ],
+      "mj_axis": [
+        0,
+        1,
+        0
+      ],
+      "ccw_to_mj_sign": 1,
+      "ticks_sign": -1,
+      "zero_offset_rad": 0.0,
+      "home_ticks": 2048,
+      "limit_ticks": [
+        1138,
+        3129
+      ],
+      "formula": "goal_ticks = 2048 + (-1) * round((q_mj_rad - 0.0) * 651.8986)"
+    },
+    "r_hip_yaw": {
+      "servo_id": 2,
+      "cad_part": "Servo_Hip_Top",
+      "stator_link": "base_link",
+      "rotor_link": "child",
+      "horn_out_mj": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "mj_axis": [
+        0,
+        0,
+        1
+      ],
+      "ccw_to_mj_sign": -1,
+      "ticks_sign": 1,
+      "zero_offset_rad": 0.0,
+      "home_ticks": 2048,
+      "limit_ticks": [
+        1365,
+        2731
+      ],
+      "formula": "goal_ticks = 2048 + (+1) * round((q_mj_rad - 0.0) * 651.8986)"
+    },
+    "r_hip_roll": {
+      "servo_id": 4,
+      "cad_part": "Servo_Hip_Yaw",
+      "stator_link": "r_hip_yaw_link",
+      "rotor_link": "child",
+      "horn_out_mj": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "mj_axis": [
+        1,
+        0,
+        0
+      ],
+      "ccw_to_mj_sign": 1,
+      "ticks_sign": -1,
+      "zero_offset_rad": 0.0,
+      "home_ticks": 2048,
+      "limit_ticks": [
+        1604,
+        2332
+      ],
+      "formula": "goal_ticks = 2048 + (-1) * round((q_mj_rad - 0.0) * 651.8986)"
+    },
+    "r_hip_pitch": {
+      "servo_id": 6,
+      "cad_part": "Servo_J3_Hip",
+      "stator_link": "r_thigh_link",
+      "rotor_link": "parent",
+      "horn_out_mj": [
+        -0.0,
+        1.0,
+        -0.0
+      ],
+      "mj_axis": [
+        0,
+        1,
+        0
+      ],
+      "ccw_to_mj_sign": -1,
+      "ticks_sign": 1,
+      "zero_offset_rad": 0.0,
+      "home_ticks": 2048,
+      "limit_ticks": [
+        1024,
+        3072
+      ],
+      "formula": "goal_ticks = 2048 + (+1) * round((q_mj_rad - 0.0) * 651.8986)"
+    },
+    "r_knee": {
+      "servo_id": 8,
+      "cad_part": "Servo_J4_Knee",
+      "stator_link": "r_thigh_link",
+      "rotor_link": "child",
+      "horn_out_mj": [
+        0.0,
+        1.0,
+        -0.0
+      ],
+      "mj_axis": [
+        0,
+        1,
+        0
+      ],
+      "ccw_to_mj_sign": 1,
+      "ticks_sign": -1,
+      "zero_offset_rad": 0.0,
+      "home_ticks": 2048,
+      "limit_ticks": [
+        910,
+        2867
+      ],
+      "formula": "goal_ticks = 2048 + (-1) * round((q_mj_rad - 0.0) * 651.8986)"
+    },
+    "r_ankle": {
+      "servo_id": 10,
+      "cad_part": "Servo_J5_Ankle",
+      "stator_link": "r_shank_link",
+      "rotor_link": "child",
+      "horn_out_mj": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "mj_axis": [
+        0,
+        1,
+        0
+      ],
+      "ccw_to_mj_sign": -1,
+      "ticks_sign": 1,
+      "zero_offset_rad": 0.0,
+      "home_ticks": 2048,
+      "limit_ticks": [
+        967,
+        2958
+      ],
+      "formula": "goal_ticks = 2048 + (+1) * round((q_mj_rad - 0.0) * 651.8986)"
+    }
+  },
+  "imu": {
+    "chip_label": "LGA-14L",
+    "pos_cad_mm": [
+      0.0,
+      -6.2838,
+      49.1864
+    ],
+    "pos_base_m": [
+      0.0,
+      0.0,
+      0.04758
+    ],
+    "quat_base_wxyz": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+}

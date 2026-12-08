@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+
+# FreeCAD backups
+*.FCBak
+*.FCStd1
+
+# Project ignored directories
+data/boxmini/print/
+sim2real/data/motions/
+sim2real/.venv/
+sim2real/logs/
+sim/v2/meshes/

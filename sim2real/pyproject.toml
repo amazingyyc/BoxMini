@@ -1,0 +1,19 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "boxmini-supermimic"
+version = "0.1.0"
+description = "BoxMini simulation environment and state representations for SuperMimic."
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "torch>=2.4",
+    "mujoco>=3.2",
+    "numpy>=1.26",
+    "imageio-ffmpeg>=0.5",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
