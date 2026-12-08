@@ -1,16 +1,18 @@
-# BoxMini SuperMimic 复现路线
+# BoxMini SuperMimic Training Roadmap
 
-1. **第一步：动作数据处理与验证**
-   把 `sim/motion/boxmini_v2/` 下的 CSV 转换成算法所需的动作库格式（`sim2real/data/motions/v2/`，含模型版本与运动学校验元数据），并回放确认转换后的全身轨迹无误。
+English | [中文](./README_zh.md)
 
-2. **第二步：配齐依赖并搭建 BoxMini 仿真环境**
-   配好运行依赖，将 `sim/v2/scene.xml` 和第一步转好的动作数据接入环境，确认并行仿真能正常重置、步进和读取状态。
+1. **Step 1: Reference Motion Conversion & Verification**
+   Convert the 50 Hz CSV reference motions under `sim/motion/boxmini_v2/` into the MotionLoader `.npz` format (`sim2real/data/motions/v2/`, including model version and kinematics verification metadata), then replay in MuJoCo to confirm whole-body trajectories are valid.
 
-3. **第三步：单动作冒烟训练**
-   先拿 1 条基础步行数据跑通世界模型 + 策略训练闭环，验证 BoxMini 能正常收敛跟住动作。
+2. **Step 2: Environment Setup & Verification**
+   Install dependencies via `uv`, wire `sim/v2/scene.xml` and the converted motions into `BoxMiniSimEnv`, and verify parallel environment reset, stepping, and state readouts.
 
-4. **第四步：全量动作库联合训练**
-   把全部 28 条动作放进去一起训出完整多技能策略。
+3. **Step 3: Single-Clip Smoke Training**
+   Train the world model + policy end-to-end on a single basic walking clip to verify BoxMini converges and tracks the reference motion cleanly.
 
-5. **第五步：全量回放验收与模型导出**
-   测试全部动作的跟踪效果，导出最终部署模型。
+4. **Step 4: Multi-Clip Joint Training**
+   Train a unified multi-skill policy across the full motion library.
+
+5. **Step 5: Evaluation & ONNX Export**
+   Evaluate tracking performance across clips and export the final ONNX + NumPy deployment bundle for onboard inference.

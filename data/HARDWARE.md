@@ -1,11 +1,13 @@
-# BoxMini 主要硬件清单
+# BoxMini Core Hardware List
 
-| 模块 | 型号 / 规格 | 数量 | 说明 |
+English | [中文](./HARDWARE_zh.md)
+
+| Module | Model / Spec | Qty | Notes |
 | :--- | :--- | :---: | :--- |
-| **主控** | `Radxa ZERO 3W`（RK3566，推荐 4GB+32GB eMMC，带排针） | 1 | 运行 Linux 与策略推理 |
-| **舵机** | `飞特 HD-1910-C001`（7.4V 单轴串行总线） | 10 | 双腿 10-DoF 关节驱动（每腿 5 颗） |
-| **舵机驱动板** | `Waveshare Bus Servo Adapter (A)` | 1 | 串口总线驱动双腿舵机 |
-| **IMU** | `LSM6DS3TR-C` 六轴模块（I²C，23.0×16.3 mm，孔距 18.0 mm） | 1 | 机身角速度与姿态感知 |
-| **电池** | `NP-F550`（7.4V 2S 锂电池）+ 通用带线电池仓 | 1 套 | 整机动力与主控供电 |
-| **降压模块** | `UBEC 5V/3A`（2S–6S 同步降压） | 1 | 7.4V 转 5V 给主控供电 |
-| **关节轴承** | `ET2216`（16×22×4 mm 薄壁深沟球轴承） | 8 | 双髋 + 双膝 8 关节支撑（双踝不装） |
+| **Compute** | `Radxa ZERO 3W` (RK3566, 4GB+32GB eMMC recommended, with headers) | 1 | Runs Linux and 50 Hz policy inference |
+| **Servos** | `Feetech HD-1910-C001` (7.4V single-shaft serial bus) | 10 | 10-DoF bipedal actuation (5 per leg) |
+| **Servo Driver** | `Waveshare Bus Servo Adapter (A)` | 1 | Half-duplex serial bus driver for both legs |
+| **IMU** | `LSM6DS3TR-C` 6-axis module (I²C, 23.0×16.3 mm, 18.0 mm hole spacing) | 1 | Body angular velocity and attitude estimation |
+| **Battery** | `NP-F550` (7.4V 2S Li-ion) + generic wired battery holder | 1 set | Main power supply for servos and compute |
+| **Regulator** | `UBEC 5V/3A` (2S–6S synchronous buck) | 1 | Steps 7.4V down to 5V for the compute board |
+| **Bearings** | `ET2216` (16×22×4 mm thin-section deep-groove ball bearing) | 8 | Supports 8 joints (hips + knees; ankles excluded) |
